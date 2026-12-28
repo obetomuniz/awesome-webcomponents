@@ -282,6 +282,7 @@ A curated list of awesome Web Components tools, articles and resources.
 * [Mux Open Elements (Custom Elements for Media)](https://github.com/muxinc/elements) by Mux, Inc.
 * [ComponentForge Web Components](https://dm-cf-components.netlify.app/) by Darshan Marathe.
 * [Image Display Control](https://github.com/Frameright/image-display-control-web-component) by Frameright.
+* [OHQS Web Components (Home Calculators & Bilingual Bid-Sheet Embeds)](https://github.com/instabids/ohqs-web-components) by InstaBids Labs, Inc.
 
 
 ## WebComponents.org
